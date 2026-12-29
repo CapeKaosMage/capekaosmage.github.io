@@ -53,24 +53,49 @@
 <body>
   <main>
     <h1>Privacy Policy</h1>
-    <p class="meta"><strong>Effective Date:</strong> December 21, 2026</p>
+    <p class="meta"><strong>Effective Date:</strong> December 30, 2026</p>
 
     <p>
       This Privacy Policy describes how <strong>CapeKaosMage</strong> ("we", "us", or "our")
-      handles information in connection with the mobile game <strong>Runefall: Idle Pantheon</strong> (the "App").
+      collects, uses, and protects information in connection with the mobile game
+      <strong>Runefall: Idle Pantheon</strong> (the "App").
     </p>
 
-    <h2>1. Information We Collect Directly</h2>
+    <h2>1. Local Storage &amp; Optional Cloud Save (Firebase)</h2>
     <p>
-      We do not require account registration and do not directly collect, store, or transmit personal
-      information such as your name, email address, or location. All game progress and settings are
-      stored locally on your device.
+      You can play the App completely offline without creating an account. By default, all game
+      progress, preferences, and settings are stored locally on your device.
+    </p>
+    <p>
+      If you choose to enable optional <strong>Cloud Save</strong> by signing in with Google
+      (powered by <strong>Google Firebase Authentication</strong> and <strong>Cloud Firestore</strong>),
+      we collect and store only the minimum data needed to back up and restore your game across devices:
+    </p>
+    <ul>
+      <li>Your Google account display name, email address, and unique Firebase User ID (UID)</li>
+      <li>Your serialized game save data (clan progress, buildings, divine powers, artifacts, Divine Sparks, purchase entitlement flags, and last-synced timestamp)</li>
+    </ul>
+    <p>
+      Cloud save data is encrypted in transit and stored securely in Google Cloud Firestore solely for
+      backing up and restoring your progress. We do not sell your personal information or use your email
+      for marketing. Learn more in
+      <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase Privacy and Security</a>.
     </p>
 
-    <h2>2. Third-Party Advertising (Google AdMob)</h2>
+    <h2>2. In-App Purchases (Google Play Billing)</h2>
+    <p>
+      The App offers optional one-time in-app purchases (permanent blessings and consumable Divine Spark
+      packs) processed exclusively through <strong>Google Play Billing</strong>. We do not collect,
+      process, or store your payment card or billing details. Google Play provides the App with
+      transaction verification and entitlement status so we can unlock purchased items and support
+      <strong>Restore Purchases</strong> on your devices.
+    </p>
+
+    <h2>3. Third-Party Advertising &amp; Privacy Consent (Google AdMob)</h2>
     <p>
       The App uses <strong>Google AdMob</strong> to display optional rewarded advertisements. AdMob may
-      automatically collect certain data to serve, measure, and personalise ads, including:
+      automatically collect certain data to serve, measure, and personalise ads (subject to your consent),
+      including:
     </p>
     <ul>
       <li>Device identifiers (such as the Android Advertising ID)</li>
@@ -78,34 +103,60 @@
       <li>App interaction, ad performance, and diagnostic data</li>
     </ul>
     <p>
-      You can opt out of personalised advertising at any time through your Android device settings
-      (<strong>Settings &rarr; Google &rarr; Ads</strong>). For more details on how Google uses data,
-      review <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>
-      and <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">How Google uses data from partner apps</a>.
+      Where required by law (including the EEA, UK, and applicable US states), the App uses
+      <strong>Google's User Messaging Platform (UMP)</strong> to request your consent before initializing
+      ads. You can review, update, or withdraw your ad consent at any time via
+      <strong>Sanctum Settings &rarr; Privacy Settings</strong> (shown in applicable regions) or through
+      your Android device settings (<strong>Settings &rarr; Google &rarr; Ads</strong>). Players who
+      purchase <em>Valhalla's Favor (No Ads)</em> receive rewarded blessings directly without viewing ads.
+    </p>
+    <p>
+      For more details on how Google uses data, review
+      <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>
+      and
+      <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">How Google uses data from partner apps</a>.
     </p>
 
-    <h2>3. Children's Privacy</h2>
+    <h2>4. Children's Privacy</h2>
     <p>
-      The App is not directed to children under the age of 13, and we do not knowingly collect personal
-      information from children under 13. If you believe a child has provided personal data through a
-      third-party service in the App, please contact us so we can address it.
+      The App is not directed to children under the age of 13 (or the minimum digital consent age in
+      your jurisdiction), and we do not knowingly collect personal information from children. If you
+      believe a child has provided personal data through the App, please contact us so we can delete it.
     </p>
 
-    <h2>4. Data Retention &amp; Deletion</h2>
+    <h2 id="account-deletion">5. Data Retention &amp; Account / Data Deletion</h2>
+    <p>You stay in control of your data at all times:</p>
+    <ul>
+      <li>
+        <strong>Delete Local Game Data:</strong> Use <strong>Sanctum Settings &rarr; Hard Reset Save</strong>
+        (which preserves purchased store entitlements) or clear the App's storage / uninstall the App.
+      </li>
+      <li>
+        <strong>Delete Cloud Save Data (In-App):</strong> While signed in, open
+        <strong>Sanctum Settings &rarr; Cloud Save &rarr; Delete Cloud Save</strong> to permanently delete
+        your cloud backup from Cloud Firestore immediately.
+      </li>
+      <li>
+        <strong>Delete Your Cloud Account &amp; All Associated Data:</strong> To permanently delete your
+        Firebase Authentication account record (email, display name, and UID) along with any remaining
+        cloud save data, email us at
+        <a href="mailto:CapeKaosMage@gmail.com?subject=Delete%20Runefall%20Account">CapeKaosMage@gmail.com</a>
+        with the subject <strong>"Delete Runefall Account"</strong> from the Google email address used in
+        the App. We will permanently delete your Firebase account and cloud save data within 30 days.
+        <em>Note:</em> Transaction records for Google Play purchases are retained separately by Google Play
+        in accordance with Google's billing and legal obligations.
+      </li>
+    </ul>
+
+    <h2>6. Changes to This Policy</h2>
     <p>
-      Because game progress is stored locally on your device, you can delete all local game data at any
-      time using the in-game Hard Reset option or by clearing the App's storage/uninstalling the App.
+      We may update this Privacy Policy from time to time as we add features or comply with updated
+      regulations. Any changes will be posted on this page with an updated effective date.
     </p>
 
-    <h2>5. Changes to This Policy</h2>
+    <h2>7. Contact Us</h2>
     <p>
-      We may update this Privacy Policy from time to time (for example, if we add in-app purchases or
-      cloud saves in future updates). Any changes will be posted on this page with an updated effective date.
-    </p>
-
-    <h2>6. Contact Us</h2>
-    <p>
-      If you have questions about this Privacy Policy, contact us at:
+      If you have questions about this Privacy Policy or wish to exercise your privacy rights, contact us at:
       <a href="mailto:CapeKaosMage@gmail.com">CapeKaosMage@gmail.com</a>
     </p>
 

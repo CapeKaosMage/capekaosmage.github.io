@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Account &amp; Data Deletion — Runefall: Idle Pantheon</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0f1419;
+      --card: #182028;
+      --border: #2b3744;
+      --text: #e6edf3;
+      --muted: #9fb0c0;
+      --accent: #e0b354;
+      --danger: #d9534f;
+    }
+    body {
+      margin: 0;
+      padding: 2rem 1rem;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 2rem;
+    }
+    h1, h2 {
+      color: var(--accent);
+      margin-top: 0;
+    }
+    h2 {
+      margin-top: 1.75rem;
+      font-size: 1.2rem;
+    }
+    p, li {
+      color: var(--text);
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-bottom: 1.5rem;
+    }
+    .btn {
+      display: inline-block;
+      margin-top: 0.75rem;
+      padding: 0.75rem 1.25rem;
+      background: var(--danger);
+      color: #fff;
+      text-decoration: none;
+      font-weight: 600;
+      border-radius: 8px;
+    }
+    .btn:hover {
+      opacity: 0.92;
+    }
+    code {
+      background: #0b0f13;
+      padding: 0.15rem 0.4rem;
+      border-radius: 4px;
+      font-size: 0.95em;
+    }
+    footer {
+      margin-top: 2rem;
+      padding-top: 1rem;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Account &amp; Data Deletion</h1>
+    <p class="meta">
+      App: <strong>Runefall: Idle Pantheon</strong> &bull; Developer: <strong>CapeKaosMage</strong>
+    </p>
+
+    <p>
+      Players who signed in with Google to use Cloud Save in <strong>Runefall: Idle Pantheon</strong>
+      can permanently delete their account and all associated cloud data at any time—either directly
+      inside the app or by submitting a request below without reinstalling the app.
+    </p>
+
+    <h2>Option 1: Delete Directly In-App (Instant)</h2>
+    <ol>
+      <li>Open <strong>Runefall: Idle Pantheon</strong> on your device.</li>
+      <li>Tap the <strong>Settings</strong> (cog) icon in the top-right corner.</li>
+      <li>Scroll to the <strong>Cloud Save</strong> section.</li>
+      <li>Tap <strong>Delete Account &amp; Cloud Data</strong> and confirm.</li>
+    </ol>
+
+    <h2>Option 2: Request Deletion via Email (No App Required)</h2>
+    <p>
+      If you have already uninstalled the app or cannot sign in, email us from the Google account
+      email address you used in the game:
+    </p>
+    <p>
+      <a
+        class="btn"
+        href="mailto:capekaosmage@gmail.com?subject=Runefall%3A%20Idle%20Pantheon%20%E2%80%94%20Account%20Deletion%20Request&body=Hello%20CapeKaosMage%2C%0A%0APlease%20permanently%20delete%20my%20Runefall%3A%20Idle%20Pantheon%20account%20and%20all%20associated%20cloud%20save%20data.%0A%0AGoogle%20Account%20Email%3A%20%5BEnter%20your%20email%20here%5D"
+      >
+        Request Account Deletion via Email
+      </a>
+    </p>
+    <p>
+      Or send an email manually to <code>capekaosmage@gmail.com</code> with the subject
+      <code>Runefall: Idle Pantheon — Account Deletion Request</code> and include the Google email
+      address linked to your cloud save. Requests are processed within <strong>7 days</strong>,
+      and you will receive a confirmation email once deletion is complete.
+    </p>
+
+    <h2>What Data Is Deleted</h2>
+    <ul>
+      <li>Your Firebase Authentication account record (Google Sign-In link, user ID, and email address).</li>
+      <li>Your Cloud Save data stored in Cloud Firestore (game progress, Apotheosis stats, Artifacts, and Divine Sparks).</li>
+    </ul>
+
+    <h2>What Data Is Retained</h2>
+    <ul>
+      <li>
+        <strong>Google Play Purchase Records:</strong> In-app purchase transaction records are managed
+        by Google Play for legal, tax, and fraud-prevention compliance and cannot be deleted by CapeKaosMage.
+        If you reinstall the game later, you can still use <em>Restore Purchases</em> to recover non-consumable items.
+      </li>
+      <li>
+        <strong>Local Device Save:</strong> Deleting your cloud account does not automatically erase local
+        save data stored on your phone; you can clear local data via <em>Settings → Hard Reset</em> or by
+        uninstalling the app.
+      </li>
+    </ul>
+
+    <footer>
+      &copy; CapeKaosMage &bull; Support: <a href="mailto:capekaosmage@gmail.com" style="color: var(--accent);">capekaosmage@gmail.com</a>
+    </footer>
+  </main>
+</body>
+</html>
